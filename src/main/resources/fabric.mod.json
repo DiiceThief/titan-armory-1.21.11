@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "titan_armory",
+	"version": "${version}",
+	"name": "Titan Armory",
+	"description": "Making oversized and new weapons for Minecraft.",
+	"authors": [
+		"DiiceThief A.K.A Gobliin"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/titan_armory/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.diice.titan_armory.TitanArmory"
+		],
+		"fabric-datagen": [
+			"net.diice.titan_armory.TitanArmoryDataGenerator"
+		]
+	},
+	"mixins": [
+		"titan_armory.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.3",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
